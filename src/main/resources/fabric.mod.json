@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "baseraid", "version": "1.0.0", "name": "Base Raid AI",
+  "description": "AI player raids.", "authors": ["Operator"], "license": "MIT", "environment": "*",
+  "entrypoints": { "main": ["com.operator.baseraid.BaseRaidMod"], "client": ["com.operator.baseraid.client.BaseRaidClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "fabric-api": "*", "minecraft": "~1.21.1" }
+}
